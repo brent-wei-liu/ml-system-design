@@ -78,6 +78,7 @@ Oct 18, 2026 · @Wei Liu
 | G2 | 设计企业搜索：结合传统检索与 RAG | 04 | 关键词检索、语义检索、生成答案三者怎样组合；权限控制 |
 | G3 | 设计工具调用型 AI agent 的运行框架和评估平台 | 新题型 | 多步任务的成功怎样定义和评估；成本、延迟与安全护栏 |
 | G4 | 设计服务 1 亿日活的模型推理系统 | 01 部署与服务 | 批处理、缓存、模型压缩、自动扩缩容；延迟与成本的取舍 |
+| G5 | 设计能跨会话记住学生进度、调整讲解的对话式 AI 家教（Quizlet 真题，已写笔记） | G5、04 | 回答要基于课件（RAG）；记忆怎样组织和读写；怎样估计掌握程度并据此调整（学生模型）；回答质量怎样评估 |
 
 ## 六、建议的练习顺序
 
@@ -86,7 +87,7 @@ Oct 18, 2026 · @Wei Liu
 1. 热身（几乎就是原题，检验能否完整讲完 45 分钟）：C1 不安全内容检测、R2 中型电商推荐、S1 商品搜索。
 2. 变形（有一个关键不同点需要识别出来）：R1 短视频推荐、R3 餐厅推荐、R6 评论预测、S2 Pin 搜索。
 3. 新难点（书里没有直接对应的设计）：C2 欺诈检测、R4 推送通知、S3 自动补全、R10 上下文老虎机。
-4. 生成式 AI：G1 RAG 系统、G3 agent 评估。
+4. 生成式 AI：G1 RAG 系统、G3 agent 评估、G5 AI 家教。
 
 每练完一道，把这道题的题眼和自己漏掉的点补到对应章节笔记的"其他讨论点"里，题单和笔记会越来越贴合真实面试。
 
@@ -100,4 +101,4 @@ Oct 18, 2026 · @Wei Liu
 - [DEV Community: ML System Design Interview Questions](https://dev.to/stack_overflowed/ml-system-design-interview-questions-what-companies-really-ask-4j3c)
 - [KORE1: AI/ML Engineer Interview Questions 2026](https://www.kore1.com/ml-engineer-interview-questions/)
 
-其中 C5 虚假账号检测为常见题型，未出现在以上来源中。
+其中 C5 虚假账号检测为常见题型，未出现在以上来源中；G5 AI 家教来自 Quizlet 的真实面试。
