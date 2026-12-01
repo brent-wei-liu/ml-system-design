@@ -156,7 +156,7 @@ L = −\[ y log p + (1 − y) log(1 − p) \]
 - precision@k = 前 k 个推荐中相关视频的个数 / k。直观衡量推荐得准不准，但不考虑相关视频在前 k 个里排第几。
 - mAP（mean average precision）：对每个用户，在每个相关视频出现的位置计算一次 precision，取平均得到 AP；再对所有用户取平均：
 
-AP@k = (1/m) Σᵢ₌₁ᵏ precision@i · relᵢ
+AP@k = (1/m) Σᵢ precision@i · relᵢ，i 取前 k 个位置
 
 mAP = (1/|U|) Σ\_u AP\_u
 
