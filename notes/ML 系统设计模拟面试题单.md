@@ -57,6 +57,8 @@ Oct 18, 2026 · @Wei Liu
 | R9 | 设计金融产品推荐（类似 Credit Karma，按收入排序） | 08 | 收入取决于用户是否申请以及是否获批；概率需要校准；涉及合规和公平性 |
 | R10 | 设计基于上下文老虎机（contextual bandit）的在线学习推荐 | 06 其他讨论点 | 探索与利用的权衡；怎样离线评估一个会改变数据分布的策略 |
 | R11 | 设计促销商品的离线个性化推荐 | 06、11 | 离线批量生成即可，重点是批量预测的设计和刷新频率 |
+| R12 | 为语言学习 app 推荐难度合适的练习题（Duolingo 真题，已写笔记） | R12、G5、08 | 没有难度标签，用答对概率作代理；IRT 从作答历史同时学能力和难度；概率要和目标值比较，必须校准；选择偏差要靠探索 |
+| R13 | 为 creator 推荐合作伙伴（基于粉丝重合度，已写笔记） | R13、09、11、02 | 千万级 creator 不能两两比较，用 MinHash + LSH；合作的价值是带来新粉丝，不是越相似越好；双边匹配 |
 
 ## 四、分类与检测类
 
@@ -101,4 +103,4 @@ Oct 18, 2026 · @Wei Liu
 - [DEV Community: ML System Design Interview Questions](https://dev.to/stack_overflowed/ml-system-design-interview-questions-what-companies-really-ask-4j3c)
 - [KORE1: AI/ML Engineer Interview Questions 2026](https://www.kore1.com/ml-engineer-interview-questions/)
 
-其中 C5 虚假账号检测为常见题型，未出现在以上来源中；G5 AI 家教来自 Quizlet 的真实面试。
+其中 C5 虚假账号检测为常见题型，未出现在以上来源中；G5 AI 家教来自 Quizlet 的真实面试，R12 练习题难度来自 Duolingo 的真实面试。
